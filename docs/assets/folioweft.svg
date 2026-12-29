@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>FolioWeft</title>
+  <rect width="64" height="64" rx="14" fill="#142942"/>
+  <path d="M16 52V13h36L43 22H25v30Z" fill="#fff"/>
+  <path d="M10 30h35l-9 9H10Z" fill="#53e2c2"/>
+  <path d="M16 28h9v13h-9Z" fill="#fff"/>
+</svg>
